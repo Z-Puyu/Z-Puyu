@@ -8,9 +8,9 @@
 ## I am...
 
 - 💻 a full-time **game designer** at **Century Games** in Singapore;
+- 📑 learning to specialise in **game economy design** and **tool development**;
 - 🧑‍🎓 a National University of Singapore (NUS) graduate who studied **mathematics (primary major) and CS (second major)**;
 - ❤️ **passion-driven**, **well-organised** and a little bit **perfectionist**;
-- 🌱 currently learning **game & software development**, **operations research** and **Japanese**;
 
 ## I code in...
 
