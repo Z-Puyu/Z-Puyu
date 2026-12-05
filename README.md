@@ -8,6 +8,7 @@
 ## I am...
 
 - 💻 a full-time **game designer** at **Century Games** in Singapore;
+- 🤖 familiar with **AI-assisted game/software development** and **agentic workflows**;
 - 📑 learning to specialise in **game economy design** and **tool development**;
 - 🧑‍🎓 a National University of Singapore (NUS) graduate who studied **mathematics (primary major) and CS (second major)**;
 - ❤️ **passion-driven**, **well-organised** and a little bit **perfectionist**;
@@ -24,7 +25,7 @@
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=css,firebase,godot,html,latex,ps,react,unity,unreal" />
+    <img src="https://skillicons.dev/icons?i=unity,godot,unreal,figma,dotnet,latex,ps" />
   </a>
 </p>
 
@@ -42,7 +43,7 @@
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=rider,idea,vscode,visualstudio" />
+    <img src="https://skillicons.dev/icons?i=rider,vscode,visualstudio,obsidian" />
   </a>
 </p>
 
