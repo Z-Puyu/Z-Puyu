@@ -33,7 +33,7 @@
 
 | Project | Lanaguge | Remark |
 |:--------|:--------:|:-------|
-| [Keywords - A Unity Game Object Tagging System](https://github.com/Z-Puyu/Keywords-A-Unity-Tagging-System) | [![LaTeX](https://skillicons.dev/icons?i=cs)](https://skillicons.dev) | A utility Unity package for hierarchical game object tagging |
+| [dsh-discussion-and-plan](https://github.com/Z-Puyu/dsh-discussion-and-plan) | [![LaTeX](https://skillicons.dev/icons?i=js)](https://skillicons.dev) | A DeepSeek Harness (DSH) plugin to let your AI agent scout the project, clarify requirements and devise a plan before implementing a task via an engaging discussion session with you |
 | [Project: Supper Stretch](https://github.com/Z-Puyu/Project-Supper-Stretch) | [![LaTeX](https://skillicons.dev/icons?i=cs)](https://skillicons.dev) | My solo game development project |
 | [Dungeon Slayer](https://github.com/Z-Puyu/CS3247_Project) | [![LaTeX](https://skillicons.dev/icons?i=cpp)](https://skillicons.dev) | My game development group school project |
 | [NUS maths lecture notes collection](https://github.com/Z-Puyu/lecture-notes) | [![LaTeX](https://skillicons.dev/icons?i=latex)](https://skillicons.dev) | My personally curated lecture notes for NUS maths courses |
